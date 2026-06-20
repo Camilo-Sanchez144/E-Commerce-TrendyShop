@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrendyShop · Catálogo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Noto+Serif+Display:ital,opsz,wght@0,10..72,400;0,10..72,500;1,10..72,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  </head>
+  <body>
+    <header class="nav">
+      <a href="../index.html" class="logo">Trendy<em>Shop</em></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="../catalogo/index.html">Catálogo</a>
+        <a href="../quienes-somos/index.html">Quiénes Somos</a>
+        <a href="../contactanos/index.html">Contacto</a>
+        <div class="bag-wrap">
+          <a href="../carrito/index.html" class="bag">
+            Carrito <span class="bag__count">0</span>
+          </a>
+          <div class="mini-cart" id="mini-cart">
+            <div class="mini-cart__items" id="mini-cart-items">
+              <p class="mini-cart__empty">Tu bolsa está vacía</p>
+            </div>
+            <a href="../carrito/index.html" class="btn btn--solid mini-cart__go">Ver bolsa completa</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="cat-hero">
+      <div class="wrap">
+        <div class="eyebrow">Nuestra selección</div>
+        <h1 class="hero__title" style="margin-top: var(--s3)">
+          Catálogo<br /><em>completo</em>
+        </h1>
+        <p class="hero__lead">
+          Explora todas nuestras prendas. Filtra por categoría y encuentra tu
+          próxima pieza favorita.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="cat-filters reveal" id="filtros">
+          <button class="cat-filter is-active" data-cat="Todo">Todo</button>
+          <button class="cat-filter" data-cat="Vestidos">Vestidos</button>
+          <button class="cat-filter" data-cat="Blusas">Blusas</button>
+          <button class="cat-filter" data-cat="Abrigos">Abrigos</button>
+          <button class="cat-filter" data-cat="Faldas">Faldas</button>
+          <button class="cat-filter" data-cat="Pantalones">Pantalones</button>
+        </div>
+        <div class="cat-grid reveal" id="productos"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <div>
+          <a href="../index.html" class="footer__brand">
+            Trendy<em style="font-style: italic; color: var(--rozy)">Shop</em>
+          </a>
+          <p>Boutique femenina de prendas atemporales. Hecho con calma, pensado para durar.</p>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <b>Tienda</b>
+            <a href="../catalogo/index.html">Catálogo</a>
+            <a href="../quienes-somos/index.html">Quiénes Somos</a>
+          </div>
+          <div class="footer__col">
+            <b>Marca</b>
+            <a href="../contactanos/index.html">Contacto</a>
+
+          </div>
+        </div>
+      </div>
+      <div class="footer__legal">© 2026 TrendyShop · Todos los derechos reservados</div>
+    </footer>
+
+    <div class="modal" id="cat-modal" hidden>
+      <div class="modal__card">
+        <button class="modal__close" id="catModalClose" aria-label="Cerrar">×</button>
+        <div class="modal__img">
+          <img id="cmImg" alt="" />
+        </div>
+        <div class="modal__body">
+          <div class="modal__tag" id="cmTag"></div>
+          <h3 class="modal__name" id="cmName"></h3>
+          <div class="modal__price" id="cmPrice"></div>
+          <p class="modal__desc" id="cmDesc"></p>
+          <div class="modal__fabric" id="cmFabric"></div>
+          <div class="modal__sizes" id="cmSizes"></div>
+          <div class="modal__actions">
+            <button class="btn btn--solid" id="cmAddBtn">Añadir a la bolsa</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="../js/catalogo.js"></script>
+  </body>
+</html>

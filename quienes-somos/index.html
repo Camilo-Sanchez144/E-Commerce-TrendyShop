@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrendyShop · Quiénes Somos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Noto+Serif+Display:ital,opsz,wght@0,10..72,400;0,10..72,500;1,10..72,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a href="../index.html" class="logo">Trendy<em>Shop</em></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="../catalogo/index.html">Catálogo</a>
+        <a href="../quienes-somos/index.html">Quiénes Somos</a>
+        <a href="../contactanos/index.html">Contacto</a>
+        <div class="bag-wrap">
+          <a href="../carrito/index.html" class="bag">
+            Carrito <span class="bag__count">0</span>
+          </a>
+          <div class="mini-cart" id="mini-cart">
+            <div class="mini-cart__items" id="mini-cart-items">
+              <p class="mini-cart__empty">Tu bolsa está vacía</p>
+            </div>
+            <a href="../carrito/index.html" class="btn btn--solid mini-cart__go">Ver bolsa completa</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="about-hero">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+      <div class="wrap" style="position: relative">
+        <div class="eyebrow">Nuestra historia</div>
+        <h1 class="hero__title" style="margin-top: var(--s3)">
+          Quiénes hacen<br /><em>TrendyShop</em>
+        </h1>
+        <p class="hero__lead">
+          Somos un equipo de desarrolladores full stack que cree en la moda
+          accesible, la transparencia y la tecnología bien hecha.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="head-row reveal">
+          <div>
+            <div class="eyebrow">Nuestra trayectoria</div>
+            <h2 class="section__title" style="margin-top: var(--s2)">
+              De la idea a la
+              <span class="glow"><span>realidad</span></span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="story reveal">
+          <div class="story__img">
+            <img src="../img/prenda1.png" alt="TrendyShop en sus inicios — Vestido Aurora" />
+          </div>
+          <div class="story__text">
+            <span class="story__badge story__badge--dark">2018</span>
+            <h3>El Comienzo</h3>
+            <p>
+              TrendyShop nació con una visión clara: democratizar la moda y
+              hacer que las últimas tendencias fueran accesibles para todos. Lo
+              que comenzó como un emprendimiento familiar creció hasta
+              convertirse en una de las plataformas más prometedoras del mercado
+              colombiano.
+            </p>
+            <ul class="story__list">
+              <li>5 tiendas físicas en operación</li>
+              <li>10,000+ clientes satisfechos</li>
+              <li>Envíos rápidos a todo el país</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="story story--reverse reveal">
+          <div class="story__img">
+            <img src="../img/prenda4.png" alt="Momentos de reflexión — Falda Coco" />
+          </div>
+          <div class="story__text">
+            <span class="story__badge story__badge--warn">2025</span>
+            <h3>La Crisis</h3>
+            <p>
+              La competencia global de gigantes como Mercado Libre, Shein y Temu
+              nos obligó a replantearnos todo. Los tiempos de envío aumentaron,
+              la satisfacción cayó y perdimos la confianza que tanto costó
+              construir.
+            </p>
+            <div class="story__alert story__alert--warn">
+              <strong>Reconocemos que fallamos.</strong> Nuestros clientes
+              merecían más y no estuvimos a la altura de sus expectativas.
+            </div>
+          </div>
+        </div>
+
+        <div class="story reveal">
+          <div class="story__img">
+            <img src="../img/modelo.jpg" alt="El nuevo TrendyShop — equipo renovado" />
+          </div>
+          <div class="story__text">
+            <span class="story__badge story__badge--ok">2026</span>
+            <h3>Nuestra Recuperación</h3>
+            <p>
+              Hoy renacemos con un compromiso renovado. Invertimos en tecnología
+              de última generación, reestructuramos nuestra cadena logística y
+              pusimos al cliente en el centro de cada decisión.
+            </p>
+            <div class="story__alert story__alert--ok">
+              <strong>Nuevo compromiso:</strong> transparencia total, calidad
+              garantizada y atención personalizada.
+            </div>
+            <a
+              href="../catalogo/index.html"
+              class="btn btn--solid"
+              style="margin-top: var(--s4)"
+              >Explorar colección</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--linen">
+      <div class="wrap">
+        <div class="head-row reveal">
+          <div>
+            <div class="eyebrow">Lo que nos define</div>
+            <h2 class="section__title" style="margin-top: var(--s2)">
+              Nuestros valores
+            </h2>
+          </div>
+        </div>
+        <div class="values-grid reveal">
+          <div class="value-item" data-tilt>
+            <div class="value-sym">&diams;</div>
+            <h4>Transparencia</h4>
+            <p>
+              Cada precio, cada política y cada proceso es claro y visible para
+              nuestros clientes.
+            </p>
+          </div>
+          <div class="value-item" data-tilt>
+            <div class="value-sym">&hearts;</div>
+            <h4>Seguridad</h4>
+            <p>
+              Tu información protegida con los más altos estándares de
+              encriptación digital.
+            </p>
+          </div>
+          <div class="value-item" data-tilt>
+            <div class="value-sym">&starf;</div>
+            <h4>Calidad</h4>
+            <p>
+              Cada producto seleccionado con exigentes estándares para
+              garantizar tu satisfacción.
+            </p>
+          </div>
+          <div class="value-item" data-tilt>
+            <div class="value-sym">&raquo;</div>
+            <h4>Agilidad</h4>
+            <p>
+              Procesos ágiles y entregas eficientes. Nos movemos rápido para que
+              tú no tengas que esperar.
+            </p>
+          </div>
+          <div class="value-item" data-tilt>
+            <div class="value-sym">&phone;</div>
+            <h4>Atención</h4>
+            <p>
+              Soporte humano 24/7. Cada pregunta, cada queja, cada sugerencia
+              importa.
+            </p>
+          </div>
+          <div class="value-item" data-tilt>
+            <div class="value-sym">&infin;</div>
+            <h4>Confianza</h4>
+            <p>
+              Reconstruimos la confianza con hechos, no con palabras. Cada
+              pedido es una promesa cumplida.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipo" class="team">
+      <div class="wrap">
+        <div class="team__head">
+          <div class="eyebrow">El equipo</div>
+          <h2 class="section__title" style="margin-top: var(--s2)">
+            Desarrolladores Full Stack
+          </h2>
+        </div>
+        <div class="team__grid reveal">
+          <div class="member" data-tilt>
+            <div class="member__avatar"><span>M</span></div>
+            <div class="member__name">María Góngora</div>
+            <div class="member__role">Desarrolladora Frontend</div>
+          </div>
+          <div class="member" data-tilt>
+            <div class="member__avatar"><span>C</span></div>
+            <div class="member__name">Carol Sepúlveda</div>
+            <div class="member__role">Desarrolladora Backend</div>
+          </div>
+          <div class="member" data-tilt>
+            <div class="member__avatar"><span>A</span></div>
+            <div class="member__name">Andrés Escobar</div>
+            <div class="member__role">Desarrollo Full Stack</div>
+          </div>
+          <div class="member" data-tilt>
+            <div class="member__avatar"><span>Y</span></div>
+            <div class="member__name">Yosed Sánchez</div>
+            <div class="member__role">Desarrollador Full Stack</div>
+          </div>
+          <div class="member" data-tilt>
+            <div class="member__avatar"><span>J</span></div>
+            <div class="member__name">Julián Malpica</div>
+            <div class="member__role">SCRUM Master</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="about-stats reveal">
+          <div>
+            <div class="stat__num">5,000+</div>
+            <div class="stat__label">productos disponibles</div>
+          </div>
+          <div>
+            <div class="stat__num">50K+</div>
+            <div class="stat__label">clientes felices</div>
+          </div>
+          <div>
+            <div class="stat__num">100K+</div>
+            <div class="stat__label">envíos completados</div>
+          </div>
+          <div>
+            <div class="stat__num">98%</div>
+            <div class="stat__label">satisfacción</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-cta">
+      <div class="wrap reveal">
+        <div class="eyebrow">¿Lista para descubrir?</div>
+        <h2
+          class="section__title"
+          style="margin-top: var(--s2); margin-bottom: var(--s4)"
+        >
+          Explora nuestra colección
+        </h2>
+        <a href="../catalogo/index.html" class="btn btn--solid"
+          >Ver colección</a
+        >
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <div>
+          <a href="../index.html" class="footer__brand">
+            Trendy<em style="font-style: italic; color: var(--rozy)">Shop</em>
+          </a>
+          <p>
+            Boutique femenina de prendas atemporales. Hecho con calma, pensado
+            para durar.
+          </p>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <b>Tienda</b>
+            <a href="../catalogo/index.html">Catálogo</a>
+            <a href="../catalogo/index.html">Novedades</a>
+            <a href="../catalogo/index.html">Lookbook</a>
+          </div>
+          <div class="footer__col">
+            <b>Marca</b>
+            <a href="../quienes-somos/index.html">Quiénes Somos</a>
+            <a href="../contactanos/index.html">Contacto</a>
+
+          </div>
+        </div>
+      </div>
+      <div class="footer__legal">
+        © 2026 TrendyShop · Todos los derechos reservados
+      </div>
+    </footer>
+
+    <script type="module" src="../js/about.js"></script>
+  </body>
+</html>
